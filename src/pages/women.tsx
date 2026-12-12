@@ -29,25 +29,25 @@ interface Product {
 // Temporary Women collection products using local storefront images.
 const sampleProducts: Product[] = [
     // Women's jackets.
-    { id: 1, name: 'Women Alpine Ski Jacket', slug: 'women-alpine-ski-jacket', category: 'Jackets', colors: ['Black', 'White'], regularPrice: 13999, salePrice: 11999, featured: true, dateAdded: 15, image: '/images/storefront/women-snow-mountain-collections.jpg' },
-    { id: 2, name: 'Women Insulated Snow Jacket', slug: 'women-insulated-snow-jacket', category: 'Jackets', colors: ['Blue', 'White'], regularPrice: 15999, salePrice: null, featured: true, dateAdded: 14, image: '/images/storefront/Men-Alpine-Ski-Jacket.jpg' },
-    { id: 3, name: 'Women Mountain Shell Jacket', slug: 'women-mountain-shell-jacket', category: 'Jackets', colors: ['Red', 'Grey'], regularPrice: 10999, salePrice: 9499, featured: false, dateAdded: 13, image: '/images/storefront/hiking-jacket.jpg' },
+    { id: 1, name: 'Women Alpine Ski Jacket', slug: 'women-alpine-ski-jacket', category: 'Jackets', colors: ['Black', 'White'], regularPrice: 13999, salePrice: 11999, featured: true, dateAdded: 15, image: `${import.meta.env.BASE_URL}images/storefront/women-snow-mountain-collections.jpg` },
+    { id: 2, name: 'Women Insulated Snow Jacket', slug: 'women-insulated-snow-jacket', category: 'Jackets', colors: ['Blue', 'White'], regularPrice: 15999, salePrice: null, featured: true, dateAdded: 14, image: `${import.meta.env.BASE_URL}images/storefront/Men-Alpine-Ski-Jacket.jpg` },
+    { id: 3, name: 'Women Mountain Shell Jacket', slug: 'women-mountain-shell-jacket', category: 'Jackets', colors: ['Red', 'Grey'], regularPrice: 10999, salePrice: 9499, featured: false, dateAdded: 13, image: `${import.meta.env.BASE_URL}images/storefront/hiking-jacket.jpg` },
     // Women's bottoms.
-    { id: 4, name: 'Women Ski Pants', slug: 'women-ski-pants', category: 'Bottoms', colors: ['Black', 'Blue'], regularPrice: 8999, salePrice: null, featured: true, dateAdded: 12, image: '/images/storefront/Ski Clothing.jpg' },
-    { id: 5, name: 'Women Technical Snow Pants', slug: 'women-technical-snow-pants', category: 'Bottoms', colors: ['White', 'Black'], regularPrice: 9999, salePrice: 8499, featured: false, dateAdded: 11, image: '/images/storefront/snow-ski.jpg' },
-    { id: 6, name: 'Women Hiking Trousers', slug: 'women-hiking-trousers', category: 'Bottoms', colors: ['Grey', 'Green'], regularPrice: 6499, salePrice: null, featured: false, dateAdded: 10, image: '/images/storefront/Hiking & Trekking.jpg' },
+    { id: 4, name: 'Women Ski Pants', slug: 'women-ski-pants', category: 'Bottoms', colors: ['Black', 'Blue'], regularPrice: 8999, salePrice: null, featured: true, dateAdded: 12, image: `${import.meta.env.BASE_URL}images/storefront/Ski Clothing.jpg` },
+    { id: 5, name: 'Women Technical Snow Pants', slug: 'women-technical-snow-pants', category: 'Bottoms', colors: ['White', 'Black'], regularPrice: 9999, salePrice: 8499, featured: false, dateAdded: 11, image: `${import.meta.env.BASE_URL}images/storefront/snow-ski.jpg` },
+    { id: 6, name: 'Women Hiking Trousers', slug: 'women-hiking-trousers', category: 'Bottoms', colors: ['Grey', 'Green'], regularPrice: 6499, salePrice: null, featured: false, dateAdded: 10, image: `${import.meta.env.BASE_URL}images/storefront/Hiking & Trekking.jpg` },
     // Women's layers.
-    { id: 7, name: 'Women Thermal Base Layer', slug: 'women-thermal-base-layer', category: 'Layers', colors: ['Black', 'White'], regularPrice: 3999, salePrice: 3499, featured: true, dateAdded: 9, image: '/images/storefront/Ski Clothing.jpg' },
-    { id: 8, name: 'Women Performance Mid Layer', slug: 'women-performance-mid-layer', category: 'Layers', colors: ['Blue', 'Grey'], regularPrice: 5499, salePrice: null, featured: false, dateAdded: 8, image: '/images/storefront/hiking-jacket.jpg' },
-    { id: 9, name: 'Women Fleece Hoodie', slug: 'women-fleece-hoodie', category: 'Layers', colors: ['Red', 'Green'], regularPrice: 4999, salePrice: 4299, featured: false, dateAdded: 7, image: '/images/storefront/Rossignol Black Ski Jacket Front View.jpg' },
+    { id: 7, name: 'Women Thermal Base Layer', slug: 'women-thermal-base-layer', category: 'Layers', colors: ['Black', 'White'], regularPrice: 3999, salePrice: 3499, featured: true, dateAdded: 9, image: `${import.meta.env.BASE_URL}images/storefront/Ski Clothing.jpg` },
+    { id: 8, name: 'Women Performance Mid Layer', slug: 'women-performance-mid-layer', category: 'Layers', colors: ['Blue', 'Grey'], regularPrice: 5499, salePrice: null, featured: false, dateAdded: 8, image: `${import.meta.env.BASE_URL}images/storefront/hiking-jacket.jpg` },
+    { id: 9, name: 'Women Fleece Hoodie', slug: 'women-fleece-hoodie', category: 'Layers', colors: ['Red', 'Green'], regularPrice: 4999, salePrice: 4299, featured: false, dateAdded: 7, image: `${import.meta.env.BASE_URL}images/storefront/Rossignol Black Ski Jacket Front View.jpg` },
     // Women's footwear.
-    { id: 10, name: 'Women Alpine Ski Boots', slug: 'women-alpine-ski-boots', category: 'Footwear', colors: ['Black', 'White'], regularPrice: 19999, salePrice: 17999, featured: true, dateAdded: 6, image: '/images/storefront/Rossignol-Ski-Boots.jpg' },
-    { id: 11, name: 'Women Outdoor Shoes', slug: 'women-outdoor-shoes', category: 'Footwear', colors: ['Grey', 'Blue'], regularPrice: 10999, salePrice: null, featured: false, dateAdded: 5, image: '/images/storefront/shoes.jpg' },
+    { id: 10, name: 'Women Alpine Ski Boots', slug: 'women-alpine-ski-boots', category: 'Footwear', colors: ['Black', 'White'], regularPrice: 19999, salePrice: 17999, featured: true, dateAdded: 6, image: `${import.meta.env.BASE_URL}images/storefront/Rossignol-Ski-Boots.jpg` },
+    { id: 11, name: 'Women Outdoor Shoes', slug: 'women-outdoor-shoes', category: 'Footwear', colors: ['Grey', 'Blue'], regularPrice: 10999, salePrice: null, featured: false, dateAdded: 5, image: `${import.meta.env.BASE_URL}images/storefront/shoes.jpg` },
     // Women's accessories.
-    { id: 12, name: 'Women Winter Sports Gloves', slug: 'women-winter-sports-gloves', category: 'Accessories', colors: ['Black', 'Red'], regularPrice: 2799, salePrice: 2299, featured: false, dateAdded: 4, image: '/images/storefront/Outdoor-Winter-Gloves.jpg' },
-    { id: 13, name: 'Women Ski Helmet', slug: 'women-ski-helmet', category: 'Accessories', colors: ['White', 'Blue'], regularPrice: 7499, salePrice: null, featured: true, dateAdded: 3, image: '/images/storefront/helmets.jpg' },
-    { id: 14, name: 'Women Sports Goggles', slug: 'women-sports-goggles', category: 'Accessories', colors: ['Black', 'Green'], regularPrice: 2499, salePrice: null, featured: false, dateAdded: 2, image: '/images/storefront/googles.jpg' },
-    { id: 15, name: 'Women Ski Accessories', slug: 'women-ski-accessories', category: 'Accessories', colors: ['Grey', 'Blue'], regularPrice: 1799, salePrice: 1499, featured: false, dateAdded: 1, image: '/images/storefront/Ski poles for alpine skiing..jpg' },
+    { id: 12, name: 'Women Winter Sports Gloves', slug: 'women-winter-sports-gloves', category: 'Accessories', colors: ['Black', 'Red'], regularPrice: 2799, salePrice: 2299, featured: false, dateAdded: 4, image: `${import.meta.env.BASE_URL}images/storefront/Outdoor-Winter-Gloves.jpg` },
+    { id: 13, name: 'Women Ski Helmet', slug: 'women-ski-helmet', category: 'Accessories', colors: ['White', 'Blue'], regularPrice: 7499, salePrice: null, featured: true, dateAdded: 3, image: `${import.meta.env.BASE_URL}images/storefront/helmets.jpg` },
+    { id: 14, name: 'Women Sports Goggles', slug: 'women-sports-goggles', category: 'Accessories', colors: ['Black', 'Green'], regularPrice: 2499, salePrice: null, featured: false, dateAdded: 2, image: `${import.meta.env.BASE_URL}images/storefront/googles.jpg` },
+    { id: 15, name: 'Women Ski Accessories', slug: 'women-ski-accessories', category: 'Accessories', colors: ['Grey', 'Blue'], regularPrice: 1799, salePrice: 1499, featured: false, dateAdded: 1, image: `${import.meta.env.BASE_URL}images/storefront/Ski poles for alpine skiing..jpg` },
 ];
 
 // Product categories.

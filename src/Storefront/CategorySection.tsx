@@ -6,25 +6,25 @@ const categories = [
         name: 'Men',
         subtitle: 'Explore Men Collection',
         href: '/men',
-        image: '/images/storefront/men-ski-jackets.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/Men-ski-jackets.jpg`,
     },
     {
         name: 'Women',
         subtitle: 'Explore Women Collection',
         href: '/women',
-        image: '/images/storefront/women-snow-mountain-collections.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/women-snow-mountain-collections.jpg`,
     },
     {
         name: 'Kids',
         subtitle: 'Explore Kids Collection',
         href: '/kids',
-        image: '/images/storefront/kids-outdoor-collections.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/kids-outdoor-collections.jpg`,
     },
     {
         name: 'Activities',
         subtitle: 'Find Your Adventure',
         href: '/activities',
-        image: '/images/storefront/Activities-Mountain-hiking-adventure.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/Activities-Mountain-hiking-adventure.jpg`,
     },
 ];
 

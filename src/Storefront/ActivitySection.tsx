@@ -8,25 +8,25 @@ const activities = [
         name: 'Ski & Snow',
         subtitle: 'Conquer the mountains',
         href: '/activities/ski-and-snow',
-        image: '/images/storefront/Activity-ski-snow.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/Activity-ski-snow.jpg`,
     },
     {
         name: 'Hiking & Trekking',
         subtitle: 'Explore the outdoors',
         href: '/activities/hiking-and-trekking',
-        image: '/images/storefront/Activity-Hiking-Trekking.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/Activity-Hiking-Trekking.jpg`,
     },
     {
         name: 'Trail Running',
         subtitle: 'Find your next trail',
         href: '/activities/trail-running',
-        image: '/images/storefront/Activity-Trail-Running.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/Activity-Trail-Running.jpg`,
     },
     {
         name: 'City & Lifestyle',
         subtitle: 'Adventure meets everyday',
         href: '/activities/city-lifestyle',
-        image: '/images/storefront/Activity-City-Lifestyle.jpg',
+        image: `${import.meta.env.BASE_URL}images/storefront/Activity-City-Lifestyle.jpg`,
     },
 ];
 

@@ -29,25 +29,25 @@ interface Product {
 // Temporary Kids collection products using available storefront images.
 const sampleProducts: Product[] = [
     // Kids jackets.
-    { id: 1, name: 'Kids Alpine Ski Jacket', slug: 'kids-alpine-ski-jacket', category: 'Jackets', colors: ['Blue', 'Black'], regularPrice: 8999, salePrice: 7499, featured: true, dateAdded: 15, image: '/images/storefront/kids-outdoor-collections.jpg' },
-    { id: 2, name: 'Kids Insulated Snow Jacket', slug: 'kids-insulated-snow-jacket', category: 'Jackets', colors: ['Red', 'Blue'], regularPrice: 9999, salePrice: null, featured: true, dateAdded: 14, image: '/images/storefront/Men-Alpine-Ski-Jacket.jpg' },
-    { id: 3, name: 'Kids Mountain Shell Jacket', slug: 'kids-mountain-shell-jacket', category: 'Jackets', colors: ['Green', 'Grey'], regularPrice: 7499, salePrice: 6499, featured: false, dateAdded: 13, image: '/images/storefront/hiking-jacket.jpg' },
+    { id: 1, name: 'Kids Alpine Ski Jacket', slug: 'kids-alpine-ski-jacket', category: 'Jackets', colors: ['Blue', 'Black'], regularPrice: 8999, salePrice: 7499, featured: true, dateAdded: 15, image: `${import.meta.env.BASE_URL}images/storefront/kids-outdoor-collections.jpg` },
+    { id: 2, name: 'Kids Insulated Snow Jacket', slug: 'kids-insulated-snow-jacket', category: 'Jackets', colors: ['Red', 'Blue'], regularPrice: 9999, salePrice: null, featured: true, dateAdded: 14, image: `${import.meta.env.BASE_URL}images/storefront/Men-Alpine-Ski-Jacket.jpg` },
+    { id: 3, name: 'Kids Mountain Shell Jacket', slug: 'kids-mountain-shell-jacket', category: 'Jackets', colors: ['Green', 'Grey'], regularPrice: 7499, salePrice: 6499, featured: false, dateAdded: 13, image: `${import.meta.env.BASE_URL}images/storefront/hiking-jacket.jpg` },
     // Kids bottoms.
-    { id: 4, name: 'Kids Ski Pants', slug: 'kids-ski-pants', category: 'Bottoms', colors: ['Black', 'Blue'], regularPrice: 5999, salePrice: null, featured: true, dateAdded: 12, image: '/images/storefront/Ski Clothing.jpg' },
-    { id: 5, name: 'Kids Waterproof Snow Pants', slug: 'kids-waterproof-snow-pants', category: 'Bottoms', colors: ['Blue', 'Red'], regularPrice: 6499, salePrice: 5499, featured: false, dateAdded: 11, image: '/images/storefront/snow-ski.jpg' },
-    { id: 6, name: 'Kids Outdoor Hiking Trousers', slug: 'kids-outdoor-hiking-trousers', category: 'Bottoms', colors: ['Grey', 'Green'], regularPrice: 3999, salePrice: null, featured: false, dateAdded: 10, image: '/images/storefront/Hiking & Trekking.jpg' },
+    { id: 4, name: 'Kids Ski Pants', slug: 'kids-ski-pants', category: 'Bottoms', colors: ['Black', 'Blue'], regularPrice: 5999, salePrice: null, featured: true, dateAdded: 12, image: `${import.meta.env.BASE_URL}images/storefront/Ski Clothing.jpg` },
+    { id: 5, name: 'Kids Waterproof Snow Pants', slug: 'kids-waterproof-snow-pants', category: 'Bottoms', colors: ['Blue', 'Red'], regularPrice: 6499, salePrice: 5499, featured: false, dateAdded: 11, image: `${import.meta.env.BASE_URL}images/storefront/snow-ski.jpg` },
+    { id: 6, name: 'Kids Outdoor Hiking Trousers', slug: 'kids-outdoor-hiking-trousers', category: 'Bottoms', colors: ['Grey', 'Green'], regularPrice: 3999, salePrice: null, featured: false, dateAdded: 10, image: `${import.meta.env.BASE_URL}images/storefront/Hiking & Trekking.jpg` },
     // Kids layers.
-    { id: 7, name: 'Kids Thermal Base Layer', slug: 'kids-thermal-base-layer', category: 'Layers', colors: ['Black', 'White'], regularPrice: 2499, salePrice: 1999, featured: true, dateAdded: 9, image: '/images/storefront/Ski Clothing.jpg' },
-    { id: 8, name: 'Kids Performance Mid Layer', slug: 'kids-performance-mid-layer', category: 'Layers', colors: ['Blue', 'Grey'], regularPrice: 3499, salePrice: null, featured: false, dateAdded: 8, image: '/images/storefront/hiking-jacket.jpg' },
-    { id: 9, name: 'Kids Fleece Hoodie', slug: 'kids-fleece-hoodie', category: 'Layers', colors: ['Red', 'Green'], regularPrice: 2999, salePrice: 2499, featured: false, dateAdded: 7, image: '/images/storefront/Rossignol Black Ski Jacket Front View.jpg' },
+    { id: 7, name: 'Kids Thermal Base Layer', slug: 'kids-thermal-base-layer', category: 'Layers', colors: ['Black', 'White'], regularPrice: 2499, salePrice: 1999, featured: true, dateAdded: 9, image: `${import.meta.env.BASE_URL}images/storefront/Ski Clothing.jpg` },
+    { id: 8, name: 'Kids Performance Mid Layer', slug: 'kids-performance-mid-layer', category: 'Layers', colors: ['Blue', 'Grey'], regularPrice: 3499, salePrice: null, featured: false, dateAdded: 8, image: `${import.meta.env.BASE_URL}images/storefront/hiking-jacket.jpg` },
+    { id: 9, name: 'Kids Fleece Hoodie', slug: 'kids-fleece-hoodie', category: 'Layers', colors: ['Red', 'Green'], regularPrice: 2999, salePrice: 2499, featured: false, dateAdded: 7, image: `${import.meta.env.BASE_URL}images/storefront/Rossignol Black Ski Jacket Front View.jpg` },
     // Kids footwear.
-    { id: 10, name: 'Kids Alpine Ski Boots', slug: 'kids-alpine-ski-boots', category: 'Footwear', colors: ['Black', 'White'], regularPrice: 12999, salePrice: 11499, featured: true, dateAdded: 6, image: '/images/storefront/Rossignol-Ski-Boots.jpg' },
-    { id: 11, name: 'Kids Outdoor Shoes', slug: 'kids-outdoor-shoes', category: 'Footwear', colors: ['Grey', 'Blue'], regularPrice: 5999, salePrice: null, featured: false, dateAdded: 5, image: '/images/storefront/shoes.jpg' },
+    { id: 10, name: 'Kids Alpine Ski Boots', slug: 'kids-alpine-ski-boots', category: 'Footwear', colors: ['Black', 'White'], regularPrice: 12999, salePrice: 11499, featured: true, dateAdded: 6, image: `${import.meta.env.BASE_URL}images/storefront/Rossignol-Ski-Boots.jpg` },
+    { id: 11, name: 'Kids Outdoor Shoes', slug: 'kids-outdoor-shoes', category: 'Footwear', colors: ['Grey', 'Blue'], regularPrice: 5999, salePrice: null, featured: false, dateAdded: 5, image: `${import.meta.env.BASE_URL}images/storefront/shoes.jpg` },
     // Kids accessories.
-    { id: 12, name: 'Kids Winter Sports Gloves', slug: 'kids-winter-sports-gloves', category: 'Accessories', colors: ['Black', 'Red'], regularPrice: 1499, salePrice: 1199, featured: false, dateAdded: 4, image: '/images/storefront/Outdoor-Winter-Gloves.jpg' },
-    { id: 13, name: 'Kids Ski Helmet', slug: 'kids-ski-helmet', category: 'Accessories', colors: ['White', 'Blue'], regularPrice: 4999, salePrice: null, featured: true, dateAdded: 3, image: '/images/storefront/helmets.jpg' },
-    { id: 14, name: 'Kids Sports Goggles', slug: 'kids-sports-goggles', category: 'Accessories', colors: ['Black', 'Green'], regularPrice: 1799, salePrice: null, featured: false, dateAdded: 2, image: '/images/storefront/googles.jpg' },
-    { id: 15, name: 'Kids Ski Accessories Set', slug: 'kids-ski-accessories-set', category: 'Accessories', colors: ['Grey', 'Blue'], regularPrice: 1999, salePrice: 1699, featured: false, dateAdded: 1, image: '/images/storefront/Ski poles for alpine skiing..jpg' },
+    { id: 12, name: 'Kids Winter Sports Gloves', slug: 'kids-winter-sports-gloves', category: 'Accessories', colors: ['Black', 'Red'], regularPrice: 1499, salePrice: 1199, featured: false, dateAdded: 4, image: `${import.meta.env.BASE_URL}images/storefront/Outdoor-Winter-Gloves.jpg` },
+    { id: 13, name: 'Kids Ski Helmet', slug: 'kids-ski-helmet', category: 'Accessories', colors: ['White', 'Blue'], regularPrice: 4999, salePrice: null, featured: true, dateAdded: 3, image: `${import.meta.env.BASE_URL}images/storefront/helmets.jpg` },
+    { id: 14, name: 'Kids Sports Goggles', slug: 'kids-sports-goggles', category: 'Accessories', colors: ['Black', 'Green'], regularPrice: 1799, salePrice: null, featured: false, dateAdded: 2, image: `${import.meta.env.BASE_URL}images/storefront/googles.jpg` },
+    { id: 15, name: 'Kids Ski Accessories Set', slug: 'kids-ski-accessories-set', category: 'Accessories', colors: ['Grey', 'Blue'], regularPrice: 1999, salePrice: 1699, featured: false, dateAdded: 1, image: `${import.meta.env.BASE_URL}images/storefront/Ski poles for alpine skiing..jpg` },
 ];
 
 // Product categories.

@@ -7,7 +7,7 @@ export default function FeaturedCollection() {
             <div className="relative mx-auto min-h-[480px] max-w-[1440px] overflow-hidden bg-neutral-900 sm:min-h-[550px]">
                 {/* Background Image */}
                 <img
-                    src="/images/storefront/featured-collection.jpg"
+                    src={`${import.meta.env.BASE_URL}images/storefront/featured-collection.jpg`}
                     alt="Rossignol mountain outdoor collection"
                     className="absolute inset-0 h-full w-full object-cover"
                 />

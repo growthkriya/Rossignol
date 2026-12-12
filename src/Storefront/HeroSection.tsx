@@ -57,7 +57,7 @@ export default function HeroSection() {
 
                     {/* Existing storefront image from public/images/storefront */}
                     <img
-                        src="/images/storefront/Activity-ski-snow.jpg"
+                        src={`${import.meta.env.BASE_URL}images/storefront/Activity-ski-snow.jpg`}
                         alt="Alpine skiing adventure in the mountains"
                         className="h-full w-full object-cover object-center"
                     />
